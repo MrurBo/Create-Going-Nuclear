@@ -1,0 +1,20 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "creategoingnuclear:raw_sulfur"
+    }
+  ],
+  "results": [
+    {
+      "item": "creategoingnuclear:crushed_sulfur",
+      "count": 2
+    },
+    {
+      "item": "creategoingnuclear:crushed_sulfur",
+      "count": 1,
+      "chance": 0.3
+    }
+  ],
+  "processingTime": 250
+}

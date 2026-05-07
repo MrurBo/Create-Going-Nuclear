@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "creategoingnuclear:raw_uranium"
+    }
+  ],
+  "results": [
+    {
+      "item": "creategoingnuclear:crushed_uranium"
+    },
+    {
+      "item": "creategoingnuclear:crushed_uranium",
+      "count": 2,
+      "chance": 0.3
+    }
+  ],
+  "processingTime": 250
+}

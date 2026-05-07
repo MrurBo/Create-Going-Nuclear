@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "creategoingnuclear:crushed_sulfur"
+    }
+  ],
+  "results": [
+    {
+      "item": "creategoingnuclear:crushed_sulfur"
+    }
+  ],
+  "heatRequirement": "heated"
+}
